@@ -341,6 +341,18 @@ export type ExperienceItem = {
 
 export const experience: ExperienceItem[] = [
   {
+    role: "Online Sales Admin",
+    company: "IVARO Furniture, Nusantara Sakti Group",
+    period: "Sep 2026 — Present",
+    location: "Probation",
+    description:
+      "Managed online sales operations across multiple digital channels, handling customer data, sales inquiries, and order coordination while supporting lead generation through social media and marketplace platforms.",
+    achievements: [
+      "Managed daily customer data of 20–30 consumers through spreadsheets and internal systems, while handling sales inquiries and transactions across WhatsApp, CRM, marketplace chats, and phone calls in coordination with production and finance teams.",
+      "Managed social media and marketplace operations to generate leads, monitoring account growth and reach through platform dashboards and analyzing Meta Ads data using Excel PivotTables.",
+    ],
+  },
+  {
     role: "Editorial & Publishing Intern",
     company: "PPID UIN Syarif Hidayatullah Jakarta",
     period: "Apr 2025 — Aug 2025",
