@@ -572,15 +572,25 @@ export type Certification = {
 
 export const certifications: Certification[] = [
   {
+    name: "Data Analytics Essentials",
+    issuer: "Cisco Networking Academy · Python Institute",
+    period: "Nov 2026",
+  },
+  {
     name: "Data Analyst Bootcamp",
     issuer: "KarirNex — PT Ebiz Karisma Internasional",
     period: "Sep 2026",
     note: "Completed with “Expert” distinction",
   },
   {
-    name: "Python Essentials 1 & 2",
+    name: "Python Essentials 2",
     issuer: "Cisco Networking Academy · Python Institute",
-    period: "Nov – Dec 2025",
+    period: "Dec 2025",
+  },
+  {
+    name: "Python Essentials 1",
+    issuer: "Cisco Networking Academy · Python Institute",
+    period: "Nov 2025",
   },
 ];
 
