@@ -473,9 +473,10 @@ export const leadershipExperience: ExperienceItem[] = [
     period: "Mar 2024 — Jul 2024",
     location: "Team of 30",
     description:
-      "Led a 30-person team building an enterprise system, defining scope, timeline, and module ownership across the group.",
+      "Led a 30-person team in developing an enterprise system, defining project scope, managing timelines, and coordinating module ownership across the team.",
     achievements: [
-      "Delivered every module on schedule while coordinating documentation and progress reporting to faculty.",
+      "Coordinated the development of multiple system modules, ensuring all deliverables were completed on schedule.",
+      "Managed project documentation, progress tracking, and reporting to faculty throughout the project lifecycle.",
     ],
   },
 ];
