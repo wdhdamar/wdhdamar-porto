@@ -422,10 +422,10 @@ export const organizationalExperience: ExperienceItem[] = [
     period: "Jun 2024 — Apr 2025",
     location: "Division Head",
     description:
-      "Led the Education & Research division, setting the agenda, delegating to staff, and steering programs through to completion.",
+      "Led the Education & Research division, setting program priorities, delegating responsibilities, and overseeing the execution of student development initiatives.",
     achievements: [
-      "Designed and delivered 5 division work programs, all reaching 100%+ of their targets.",
-      "Guided staff through execution with regular coordination, consultation, and problem-solving.",
+      "Designed and delivered 5 division work programs, achieving more than 100% of the overall targets.",
+      "Guided staff through program execution with regular coordination, consultation, and problem-solving.",
     ],
   },
   {
@@ -434,10 +434,10 @@ export const organizationalExperience: ExperienceItem[] = [
     period: "Aug 2023 — Apr 2024",
     location: "Staff",
     description:
-      "Acted as the main point of contact for students entering academic competitions, coordinating funding, mentorship, and logistics.",
+      "Acted as a key contact for students participating in academic and non-academic competitions, coordinating funding, mentorship, and administrative support.",
     achievements: [
-      "Facilitated funding and mentorship for 13 student competition teams.",
-      "Recruited 11 mentors via social media to support competition participants.",
+      "Facilitated funding and participation for 13 student teams across 11 competitions.",
+      "Coordinated competition support to help students access the resources and guidance needed throughout their participation.",
     ],
   },
   {
