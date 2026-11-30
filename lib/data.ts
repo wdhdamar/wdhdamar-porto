@@ -346,10 +346,11 @@ export const experience: ExperienceItem[] = [
     period: "Sep 2026 — Present",
     location: "Probation",
     description:
-      "Managed online sales operations across multiple digital channels, handling customer data, sales inquiries, and order coordination while supporting lead generation through social media and marketplace platforms.",
+      "Manage online sales operations across multiple digital channels, handling customer data, sales inquiries, and order coordination while monitoring marketplace and social media performance.",
     achievements: [
-      "Managed daily customer data of 20–30 consumers through spreadsheets and internal systems, while handling sales inquiries and transactions across WhatsApp, CRM, marketplace chats, and phone calls in coordination with production and finance teams.",
-      "Managed social media and marketplace operations to generate leads, monitoring account growth and reach through platform dashboards and analyzing Meta Ads data using Excel PivotTables.",
+      "Manage 20–30 daily customer records through spreadsheets and internal systems, while handling inquiries and transactions across WhatsApp, CRM, marketplace chats, and phone calls.",
+      "Coordinate order processing with Production and Finance teams to support smooth transaction fulfilment.",
+      "Monitor social media and marketplace account performance through platform dashboards, and analyse Meta Ads data using Excel PivotTables.",
     ],
   },
   {
