@@ -500,33 +500,33 @@ export const skillGroups: SkillGroup[] = [
   {
     category: "Data Viz & BI",
     skills: [
+      "Excel (PivotTables, Power Query, XLOOKUP)",
+      "Google Sheets",
       "Power BI",
       "Looker Studio",
-      "Excel (PivotTables & Power Query)",
-      "matplotlib",
+      "Matplotlib",
       "KPI Dashboards",
     ],
   },
   {
-    category: "Languages & Frameworks",
+    category: "Programming Languages",
     skills: [
       "Python",
-      "SQL",
-      "TypeScript",
       "JavaScript",
       "PHP",
-      "Laravel",
-      "React",
-      "Next.js",
+      "TypeScript",
     ],
   },
   {
-    category: "Frontend & UI",
+    category: "Web Development",
     skills: [
+      "Laravel",
+      "React",
+      "Next.js",
+      "HTML & CSS",
       "Tailwind CSS",
       "Bootstrap",
       "Blade",
-      "HTML & CSS",
       "Responsive Design",
     ],
   },
@@ -535,17 +535,16 @@ export const skillGroups: SkillGroup[] = [
     skills: ["LLM APIs (Groq)", "REST API", "API Integration"],
   },
   {
-    category: "GIS & Tools",
-    skills: ["Leaflet.js", "Web GIS", "Git & GitHub"],
-  },
-  {
-    category: "Analysis & Leadership",
+    category: "System Analysis & Testing",
     skills: [
       "Requirement Analysis",
       "UML",
       "Software Testing",
-      "Team Leadership",
     ],
+  },
+  {
+    category: "GIS & Tools",
+    skills: ["Leaflet.js", "Web GIS", "Git & GitHub"],
   },
 ];
 
