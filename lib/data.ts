@@ -4,7 +4,7 @@ export const siteConfig = {
   initials: "WD",
   role: "Data & Analytics",
   tagline:
-    "I turn raw data into decisions, cleaning, querying, and visualising it end to end with SQL, Python, and BI tools.",
+    "I work with data to uncover business insights, support decision-making, and improve operational visibility through SQL, Python, Excel, and BI tools.",
   location: "Indonesia",
   email: "wdhdamar@gmail.com",
   availability: "Open to data & analytics roles",

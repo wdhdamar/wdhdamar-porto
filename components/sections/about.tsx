@@ -44,20 +44,13 @@ export function About() {
             <Reveal delay={0.12}>
               <div className="mt-6 space-y-4 text-base leading-relaxed text-muted text-pretty">
                 <p>
-                  I&apos;m an Information Systems student at UIN Syarif
-                  Hidayatullah Jakarta building my career in data. I work as an
-                  analyst today and I&apos;m growing toward data engineering and
-                  data management next. My work covers the full arc: pulling messy
-                  exports into shape with SQL and Python, modelling them, and
-                  turning the result into dashboards people can actually act on.
+                  I&apos;m an Information Systems graduate from UIN Syarif Hidayatullah Jakarta with a strong interest in data analytics and business intelligence.
                 </p>
                 <p>
-                  That builds on a full-stack background. I&apos;ve built web
-                  applications with Laravel and Next.js, modeled databases, and
-                  integrated AI and REST APIs, which keeps me comfortable wherever
-                  data meets systems. So I&apos;m equally open to broader IT roles
-                  like system analyst or IT support, and I back it all up with
-                  leadership from running teams and national-scale events.
+                  My experience combines data analysis, operational administration, and information systems development. In my current role as an Online Sales Admin, I handle daily customer records, monitor sales and marketplace performance, and coordinate transactions across departments. I also work on data projects involving SQL, Python, Excel, and BI tools to explore business trends and turn raw data into meaningful insights.
+                </p>
+                <p>
+                  With a background in web development, database management, and organizational leadership, I bring both analytical thinking and an understanding of how information systems support business operations.
                 </p>
               </div>
             </Reveal>
