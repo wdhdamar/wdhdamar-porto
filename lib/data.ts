@@ -26,8 +26,8 @@ export const navLinks = [
 
 export const stats = [
   { value: "3.67", label: "GPA" },
-  { value: "14K+", label: "Rows analyzed" },
-  { value: "3", label: "Data dashboards" },
+  { value: "10K+", label: "Sales transactions analyzed" },
+  { value: "30+", label: "Team members led" },
 ];
 
 export const highlights = [
